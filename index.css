@@ -1,0 +1,71 @@
+body {
+    font-family: "Archivo Black", "Karla", sans-serif;
+    background-color: black;
+    margin: 0;
+}
+
+.main {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-color: #1F2937;
+    width: 400px;
+    height: 400px;
+    margin: 100px auto;
+    padding: 30px;
+}
+
+h1 {
+    line-height: 15px;
+}
+
+.title-1 {
+    color: white;
+}
+
+.title-2 {
+    color: #34D399;
+}
+
+p {
+    font-family: "Karla", sans-serif;
+    color: #D5D4D8;
+    line-height: 0;
+    margin-top: 30px;
+}
+
+button {
+    font-weight: 400;
+    background-color: #10B981;
+    color: #FFFFFF;
+    padding: 8px 12px;
+    margin: 25px 0;
+    border: none;
+    border-radius: 5px;
+}
+
+.line {
+    width: 375px;
+    height:  1px;
+    background-color: #2F3E53;
+}
+
+.pasd-Hold {
+    margin-top: 30px;
+    font-family: "Karla", sans-serif;
+    display: flex;
+    justify-content: space-around;
+    color: #55F991;
+}
+
+.psd {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 150px;
+    height: 25px;
+    background-color: #273549;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+}
